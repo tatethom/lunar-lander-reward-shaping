@@ -8,6 +8,8 @@ An experimental study of how reward design changes the behavior of AI agents in 
 
 ![Four-way demonstration preview](videos/comparison/comparison_episode_0_fixed_preview.png)
 
+[Read the full technical report (PDF)](docs/Tate_Thomas_Lunar_Lander_Technical_Report.pdf)
+
 ## Results
 
 **12 models · 12,017,664 training steps · 1,200 evaluation episodes**
