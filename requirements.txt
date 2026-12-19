@@ -1,0 +1,10 @@
+# Versions recorded in the original trained model metadata
+gymnasium[box2d]==1.4.0
+stable-baselines3==2.9.2
+numpy==2.4.6
+# Additional dependencies; original exact versions not recorded
+torch==2.16.0
+matplotlib
+tensorboard
+moviepy>=2,<3
+Pillow
